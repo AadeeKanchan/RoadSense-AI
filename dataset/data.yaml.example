@@ -1,0 +1,9 @@
+path: ../dataset/rdd_yolo
+train: images/train
+val: images/val
+
+names:
+  0: Longitudinal Crack
+  1: Transverse Crack
+  2: Alligator Cracking
+  3: Pothole

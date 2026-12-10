@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+
+# Database & uploads
+*.db
+*.sqlite
+*.sqlite3
+backend/instance/
+backend/uploads/observations/*
+backend/uploads/repairs/*
+!backend/uploads/observations/.gitkeep
+!backend/uploads/repairs/.gitkeep
+
+# Model weights (large .pt files ignored except config)
+backend/model_weights/*.pt
+!backend/model_weights/.gitkeep
+
+# Environment
+.env
+backend/.env
+frontend/.env
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS
+.DS_Store
+Thumbs.db

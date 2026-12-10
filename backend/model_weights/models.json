@@ -1,0 +1,10 @@
+{
+  "pothole_segmentation_best.pt": {
+    "display_name": "YOLOv8s Pothole Segmentation (Default)",
+    "description": "Custom YOLOv8s instance segmentation model trained on Roboflow COCO pothole polygons."
+  },
+  "best.pt": {
+    "display_name": "YOLOv8 Pothole Box Detector (Legacy)",
+    "description": "Bounding-box-only pothole weights."
+  }
+}

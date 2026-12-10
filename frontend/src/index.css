@@ -1,0 +1,89 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  --bg-primary: #FAFAFA;
+  --bg-secondary: #F4F4F5;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #F4F4F5;
+  --border-subtle: #E4E4E7;
+  --text-primary: #18181B;
+  --text-secondary: #71717A;
+  --text-muted: #71717A;
+  --accent-bg: #18181B;
+  --accent-fg: #FAFAFA;
+}
+
+.dark {
+  --bg-primary: #09090B;
+  --bg-secondary: #111113;
+  --bg-card: #18181B;
+  --bg-elevated: #202023;
+  --border-subtle: #27272A;
+  --text-primary: #FAFAFA;
+  --text-secondary: #A1A1AA;
+  --text-muted: #71717A;
+  --accent-bg: #FAFAFA;
+  --accent-fg: #09090B;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-subtle);
+  border-radius: 9999px;
+}
+
+/* Leaflet restraint & dark theme harmonization */
+.leaflet-container {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-secondary);
+}
+
+.dark .leaflet-tile-pane {
+  filter: brightness(0.84) contrast(1.04) saturate(0.7);
+}
+
+.roadsense-map-subdued .leaflet-tile-pane {
+  filter: grayscale(82%) brightness(1.02) contrast(0.92);
+  opacity: 0.72;
+}
+
+.dark .roadsense-map-subdued .leaflet-tile-pane {
+  filter: grayscale(85%) brightness(0.68) contrast(1.08);
+  opacity: 0.78;
+}
+
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background-color: var(--bg-card) !important;
+  color: var(--text-primary) !important;
+  border: 1px solid var(--border-subtle);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2) !important;
+  border-radius: 12px !important;
+}
